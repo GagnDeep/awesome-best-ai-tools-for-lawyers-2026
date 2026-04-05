@@ -1,53 +1,60 @@
-# Contributing to Awesome Best AI Tools for Lawyers 2026
+# Contributing
 
-Thank you for your interest in contributing!
+Thanks for contributing to `awesome-best-ai-tools-for-lawyers-2026`.
 
-## How to Contribute
+## Submission Rules
 
-1. **Fork this repository**
-2. **Add your tool** - Ensure it meets the criteria below
-3. **Submit a pull request** with a clear description
+- Every submission must include a public `github.com` repository URL.
+- No proprietary SaaS products.
+- No closed-source wrappers around closed APIs unless the GitHub repository itself provides meaningful open source functionality.
+- The repository must have a visible license on GitHub.
+- The tool must be relevant to lawyers, legal ops, contract review, legal research, OCR, redaction, legal NLP, annotation, or self-hosted legal document workflows.
 
-## Quality Standards for Added Tools
+## Required Submission Format
 
-### Required Criteria
-- Must be an **open-source project** with a public GitHub repository
-- Must be **specifically relevant to legal work** (lawyers, legal professionals, legal tech)
-- Must have an **active repository** (recent commits within 6 months)
-- Must provide a **working URL** to the GitHub repository
+Please open a pull request with:
 
-### Tool Description Requirements
-Each tool entry should include:
-- **Name** - The official project name
-- **URL** - Direct link to the GitHub repository
-- **Description** - 80-150 words describing what the tool does
-- **Stars** - Current star count on GitHub
-- **Language** - Primary programming language
-- **License** - Open source license type
+1. Repository name
+2. GitHub URL
+3. One-paragraph description
+4. Stars count
+5. Primary language
+6. License
+7. Last visible GitHub activity date
+8. Best legal use case
 
-### What NOT to Include
-- Proprietary/SaaS tools (no public source code)
-- General productivity tools not specific to legal work
-- Dead repositories (no recent commits)
-- Tools without clear legal relevance
+Example:
 
-### Categories
-When adding tools, place them in the most appropriate category:
-- Legal Research & Case Law
-- Contract Analysis & Review
-- Document Automation
-- Legal NLP & Text Analysis
-- Legal Chatbots & Assistants
-- Court & Case Management
-- Multi-language Legal AI
+```md
+#### [Tool Name](https://github.com/owner/repo)
+> **Description:** Short summary from the repository README plus why it matters for lawyers.
 
-## Style Guide
-- Use Markdown formatting consistently
-- Include badges where appropriate
-- Keep descriptions informative but concise
-- Verify all links are working before submitting
+- **GitHub:** [github.com/owner/repo](https://github.com/owner/repo)
+- **Stars:** 1234 ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2026-01-15
+- **Category:** contracts, extraction
+- **Best for:** clause extraction from agreements
+```
 
-## Review Process
-Pull requests will be reviewed within 7 days. We may suggest edits or ask for additional information about borderline submissions.
+## Quality Standard
 
-Thank you for helping make this list comprehensive and useful for the legal community!
+- Prefer verified, active repositories over abandoned demos.
+- If a category is thin, note the gap instead of stretching relevance.
+- Keep descriptions factual and derived from the repository README and GitHub metadata.
+- Do not remove an existing tool without explaining why in the pull request.
+
+## Local Checks
+
+Before submitting:
+
+```bash
+markdownlint README.md CONTRIBUTING.md
+```
+
+If `markdownlint` is unavailable, at minimum confirm the Markdown renders correctly on GitHub.
+
+## License
+
+By contributing, you agree that your contributions will be licensed under the MIT License in this repository.

@@ -1,407 +1,522 @@
-# Awesome Best AI Tools for Lawyers 2026
+---
+title: "best-ai-tools-for-lawyers-2026"
+description: "Best AI tools for lawyers in 2026: a verified open source GitHub list for legal research, contract review, OCR, redaction, and self-hosted workflows."
+icon: 📋
+category: legal-tech
+---
+
+# Best AI Tools for Lawyers 2026
 
 [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@main/media/badge.svg)](https://github.com/sindresorhus/awesome)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ![Topics](https://img.shields.io/github/stars/GagnDeep/awesome-best-ai-tools-for-lawyers-2026?style=social)
 
-> A curated collection of the best open-source AI tools for lawyers and legal professionals in 2026. These AI tools help legal professionals automate contract analysis, legal research, document review, case management, and compliance work—freeing lawyers to focus on higher-value client services.
+> This curated list of the best AI tools for lawyers in 2026 focuses only on open source projects that exist as public GitHub repositories. It is built for legal teams that want self-hosted, inspectable tooling for contract review, legal research, OCR, redaction, annotation, document intelligence, and knowledge retrieval without relying on proprietary SaaS lock-in.
 
 ## Table of Contents
-
 - [TL;DR](#tldr)
 - [Why This List](#why-this-list)
-- [Open Source AI Tools](#open-source-ai-tools)
-  - [Legal Research & Case Law](#legal-research--case-law)
-  - [Contract Analysis & Review](#contract-analysis--review)
-  - [Document Automation](#document-automation)
-  - [Legal NLP & Text Analysis](#legal-nlp--text-analysis)
-  - [Legal Chatbots & Assistants](#legal-chatbots--assistants)
-  - [Court & Case Management](#court--case-management)
-  - [Multi-language Legal AI](#multi-language-legal-ai)
+- [Open Source Tools](#open-source-tools)
 - [FAQ](#faq)
 - [Contributing](#contributing)
 - [License](#license)
 
 ## TL;DR
-
-Looking for AI tools for lawyers? Here's the quick summary:
-
-- **Best Overall**: [CourtListener](https://github.com/freelawproject/courtlistener) - Free, searchable archive of court opinions
-- **Contract Analysis**: [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill) - AI-powered contract review with CUAD risk detection
-- **Document Assembly**: [Docassemble](https://github.com/jhpyle/docassemble) - Guided interviews and document automation
-- **Legal NLP**: [Legal-NER](https://github.com/openlegaldata/legal-ner) - Named entity recognition for legal documents
-- **International Law**: [Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp) - Korean legal research tools
+- **Best legal-specific workspace:** [OpenContracts](https://github.com/JSv4/OpenContracts) for document analytics, extraction, redaction, and legal document workflows.
+- **Best legal NLP pipeline:** [Opennyai](https://github.com/OpenNyAI/Opennyai) if your work includes court judgments, structured legal text, and explainable NLP components.
+- **Best document conversion stack:** [Docling](https://github.com/docling-project/docling), [Marker](https://github.com/datalab-to/marker), and [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) for turning messy PDFs into searchable, LLM-ready inputs.
+- **Best self-hosted knowledge assistants:** [Onyx](https://github.com/onyx-dot-app/onyx), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm), and [Haystack](https://github.com/deepset-ai/haystack) for internal matter knowledge bases and firm-wide search.
+- **Best privacy stack:** [Presidio](https://github.com/microsoft/presidio) plus [scrubadub](https://github.com/LeapBeyond/scrubadub) for redaction, de-identification, and safer handling of client-sensitive material.
 
 ## Why This List
+Open source AI tools matter for lawyers because legal work is document-heavy, confidentiality-sensitive, and increasingly shaped by retrieval, extraction, summarization, and workflow automation. The best AI tools for lawyers are not just flashy demos: they need inspectable code, self-hosting paths, exportable data, and licenses your team can evaluate before moving sensitive matters into production.
 
-Legal professionals face increasing pressure to do more with less time. **AI tools for lawyers** have emerged as essential solutions for automating routine tasks like contract review, legal research, and document analysis. This list focuses exclusively on **open-source AI tools** that any law firm, solo practitioner, or legal department can deploy without vendor lock-in or subscription costs.
+This list deliberately excludes proprietary SaaS products and only includes tools that exist as public GitHub repositories. Where a category is still thin, that gap is called out directly instead of padded with unrelated products.
 
-These tools represent the cutting edge of legal technology in 2026, from large language models fine-tuned on legal corpora to specialized systems for contract analysis, e-discovery, and court filing automation.
+## Open Source Tools
 
-## Open Source AI Tools
+### Legal Research, Contract Review, and Legal NLP
 
-### Legal Research & Case Law
+#### [OpenContracts](https://github.com/JSv4/OpenContracts)
+> **Description:** OpenContracts positions itself as a free and open source document analytics platform for unstructured legal and business documents. The README emphasizes pluggable ingestion pipelines, document extraction, redaction, rights management, prompt workflows, and exportable results over the original document. That makes it one of the strongest GitHub-native starting points for law firms building self-hosted contract review or due diligence workflows. **GitHub stats:** 961 stars, TypeScript/Python, GPL-3.0. **Last GitHub activity surfaced during research:** latest visible release on 2025-10-26.
 
-#### [CourtListener](https://github.com/freelawproject/courtlistener)
-> **Description:** A fully-searchable and accessible archive of court data including growing repositories of opinions, oral arguments, judges, judicial financial records, and federal filings. CourtListener provides free access to over 4 million federal court opinions and is a cornerstone resource for legal research automation. It includes API access for developers building legal research applications and alert systems for tracking specific case developments.
-
-- **GitHub:** [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener)
-- **Stars:** 881 ⭐
-- **Language:** Python
-- **License:** Other (Open Source)
-
-#### [UK Case Law MCP Server](https://github.com/georgejeffers/uk-case-law-mcp-server)
-> **Description:** MCP server for UK case law using The National Archives API. Enables LLMs to search, retrieve, and cite UK legal judgments programmatically. This tool is essential for lawyers working with UK precedent and provides a bridge between AI systems and official government legal databases.
-
-- **GitHub:** [georgejeffers/uk-case-law-mcp-server](https://github.com/georgejeffers/uk-case-law-mcp-server)
-- **Stars:** 21 ⭐
+- **GitHub:** [github.com/JSv4/OpenContracts](https://github.com/JSv4/OpenContracts)
+- **Stars:** 961 ⭐
 - **Language:** TypeScript
-- **License:** Other
+- **License:** GPL-3.0
+- **Last Commit:** 2025-10-26 visible GitHub release activity
+- **Category:** legal-ai, contracts, extraction
+- **Best for:** self-hosted contract analytics and clause extraction
 
-#### [Explore Singapore](https://github.com/adityaprasad-sudo/ExploreSingapore)
-> **Description:** A sophisticated RAG intelligence engine for Singaporean laws, policies, and history. Built with triple-AI failover backend (Gemini/Llama/Groq), semantic embeddings using FAISS, and an Apple-inspired interactive UI. Designed for precision and high availability in legal research across Singapore jurisdictions.
+---
 
-- **GitHub:** [adityaprasad-sudo/ExploreSingapore](https://github.com/adityaprasad-sudo/ExploreSingapore)
-- **Stars:** 58 ⭐
-- **Language:** Python
-- **License:** MIT
+#### [LawGlance](https://github.com/lawglance/lawglance)
+> **Description:** LawGlance describes itself as a free open source RAG-based legal assistant designed to make legal guidance more accessible. Its README highlights legal-domain retrieval over a corpus of statutes, Redis-backed caching, Streamlit delivery, and a roadmap that includes multilingual support, document generation, and case-management-style extensions. The current implementation is especially relevant for lawyers evaluating legal assistant patterns rather than enterprise workflow depth. **GitHub stats:** 242 stars, Jupyter Notebook, Apache-2.0. **Last GitHub activity surfaced during research:** 2025-08-08.
 
-#### [Legal Cases Search](https://github.com/sachink1729/legal-cases-search-using-self-query-qdrant-llama3-langchain)
-> **Description:** Building a Legal Case Search Engine Using Qdrant, Llama 3, LangChain and Exploring Different Filtering Techniques. This project demonstrates how to build semantic search systems for legal case law using modern vector database technology.
-
-- **GitHub:** [sachink1729/legal-cases-search-using-self-query-qdrant-llama3-langchain](https://github.com/sachink1729/legal-cases-search-using-self-query-qdrant-llama3-langchain)
-- **Stars:** 16 ⭐
+- **GitHub:** [github.com/lawglance/lawglance](https://github.com/lawglance/lawglance)
+- **Stars:** 242 ⭐
 - **Language:** Jupyter Notebook
 - **License:** Apache-2.0
+- **Last Commit:** 2025-08-08
+- **Category:** legal-assistant, rag, statutes
+- **Best for:** lightweight legal Q&A prototypes
 
 ---
 
-### Contract Analysis & Review
+#### [Opennyai](https://github.com/OpenNyAI/Opennyai)
+> **Description:** Opennyai is an opinionated NLP pipeline for Indian legal documents and court judgments. The README centers on unified access to three legal-domain models: named entity recognition, rhetorical role prediction, and extractive summarization. That combination makes it more useful than a generic NLP library when you need explainable building blocks specific to judgments and structured legal text. It is research-forward but still practical for pipelines and experimentation. **GitHub stats:** 87 stars, Python, MIT. **Last GitHub activity surfaced during research:** latest visible release on 2024-05-08.
 
-#### [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill)
-> **Description:** AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready redlines. Works with Claude Code, Codex, Cursor, and 26+ tools. This is one of the most comprehensive open-source contract analysis solutions available, incorporating industry-standard risk detection methodologies.
-
-- **GitHub:** [evolsb/claude-legal-skill](https://github.com/evolsb/claude-legal-skill)
-- **Stars:** 137 ⭐
-- **Language:** MIT
-- **License:** MIT
-
-#### [Legal Redline Tools](https://github.com/evolsb/legal-redline-tools)
-> **Description:** Generate tracked-changes Word docs and redline PDFs from a contract review — the same deliverables lawyers actually send. This tool bridges the gap between AI contract analysis and the actual work product lawyers deliver to clients.
-
-- **GitHub:** [evolsb/legal-redline-tools](https://github.com/evolsb/legal-redline-tools)
-- **Stars:** 13 ⭐
+- **GitHub:** [github.com/OpenNyAI/Opennyai](https://github.com/OpenNyAI/Opennyai)
+- **Stars:** 87 ⭐
 - **Language:** Python
 - **License:** MIT
-
-#### [AI Law](https://github.com/satashili/ailaw1)
-> **Description:** A professional AI-powered contract analysis tool that provides intelligent legal review from multiple perspectives. This web application helps users analyze contracts from Party A's, Party B's, or a neutral standpoint, offering comprehensive risk assessment and modification suggestions.
-
-- **GitHub:** [satashili/ailaw1](https://github.com/satashili/ailaw1)
-- **Stars:** 18 ⭐
-- **Language:** JavaScript
-- **License:** Other
-
-#### [Contract Analyzer](https://github.com/ahmetkumass/contract-analyzer)
-> **Description:** Open-source tool for extracting and analyzing key information from legal contracts and documents with ease. Provides structured extraction of key clauses, dates, parties, and obligations from contract text.
-
-- **GitHub:** [ahmetkumass/contract-analyzer](https://github.com/ahmetkumass/contract-analyzer)
-- **Stars:** 13 ⭐
-- **Language:** Python
-- **License:** Other
-
-#### [Lawbotics](https://github.com/hasnaintypes/lawbotics)
-> **Description:** LawBotics v2 is an AI-powered legal contract analysis platform that combines machine learning with modern web technologies to automate legal document review and clause extraction. Includes a web interface for non-technical legal professionals.
-
-- **GitHub:** [hasnaintypes/lawbotics](https://github.com/hasnaintypes/lawbotics)
-- **Stars:** 17 ⭐
-- **Language:** TypeScript
-- **License:** Other
-
-#### [Legal AI Project](https://github.com/double-k-3033/Legal-AI-project)
-> **Description:** The Automated Legal Document Analysis Platform is a powerful web application that automates the laborious process of analyzing legal documents. By leveraging cutting-edge technologies such as Next.js, NLP, and machine learning models, this platform extracts relevant information and identifies potential risks from legal documents.
-
-- **GitHub:** [double-k-3033/Legal-AI-project](https://github.com/double-k-3033/Legal-AI-project)
-- **Stars:** 30 ⭐
-- **Language:** TypeScript
-- **License:** Other
-
-#### [AI Legal Compliance Assistant](https://github.com/Ramseygithub/ai-legal-compliance-assistant)
-> **Description:** AI-powered legal compliance assistant for alcohol beverage pricing laws — extracts, analyzes, and explains New York state-level regulations using RAG + knowledge-graph reasoning. Demonstrates how AI can handle specialized compliance research.
-
-- **GitHub:** [Ramseygithub/ai-legal-compliance-assistant](https://github.com/Ramseygithub/ai-legal-compliance-assistant)
-- **Stars:** 317 ⭐
-- **Language:** Python
-- **License:** Other
-
-#### [Agentic DOCX Redlining Engine](https://github.com/dealfluence/adeu)
-> **Description:** Agentic DOCX Redlining Engine. Enables LLMs to read Word documents and inject native Track Changes (w:ins, w:del) and Comments without breaking formatting. Includes Model Context Protocol (MCP) Server for integration with AI assistants.
-
-- **GitHub:** [dealfluence/adeu](https://github.com/dealfluence/adeu)
-- **Stars:** 53 ⭐
-- **Language:** Python
-- **License:** MIT
+- **Last Commit:** 2024-05-08 visible GitHub release activity
+- **Category:** legal-nlp, judgments, pipeline
+- **Best for:** legal text preprocessing and court judgment pipelines
 
 ---
 
-### Document Automation
+#### [legal_NER](https://github.com/Legal-NLP-EkStep/legal_NER)
+> **Description:** `legal_NER` is an OpenNyAI component focused on named entity recognition for Indian court judgments. The README explains why generic NER models miss legal entities such as petitioners, respondents, courts, statutes, provisions, and precedents, then packages a domain-specific approach and supporting dataset links. For lawyers or legal ops teams working on case-law corpora, this is useful as a narrow, purpose-built extraction layer instead of a generalist toolkit. **GitHub stats:** 85 stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** exact commit date was not exposed in the search snippet.
 
-#### [Docassemble](https://github.com/jhpyle/docassemble)
-> **Description:** A free, open-source expert system for guided interviews and document assembly, based on Python, YAML, and Markdown. Docassemble is widely used by legal aid organizations and law firms to create guided interviews that help users self-complete legal forms and documents. Supports complex logic, data validation, and integration with external APIs.
-
-- **GitHub:** [jhpyle/docassemble](https://github.com/jhpyle/docassemble)
-- **Stars:** 929 ⭐
-- **Language:** JavaScript
-- **License:** MIT
-
-#### [Open Agreements](https://github.com/open-agreements/open-agreements)
-> **Description:** Fill standard legal agreement templates and produce signable DOCX files. 25 templates covering NDAs, cloud terms, SAFEs, and NVCA financing documents. Enables automated generation of standard business contracts.
-
-- **GitHub:** [open-agreements/open-agreements](https://github.com/open-agreements/open-agreements)
-- **Stars:** 15 ⭐
-- **Language:** TypeScript
-- **License:** MIT
-
-#### [Legal Doc Redactor](https://github.com/moyupeng0422/legal-doc-redactor)
-> **Description:** 法律文件脱敏/还原工具 - Intelligent identification of sensitive information with batch processing support. Essential for redacting PII and confidential information from legal documents before sharing or publication.
-
-- **GitHub:** [moyupeng0422/legal-doc-redactor](https://github.com/moyupeng0422/legal-doc-redactor)
-- **Stars:** 48 ⭐
-- **Language:** HTML
-- **License:** MIT
-
-#### [LegalEase AI](https://github.com/hannahjan06/LegalEase-AI)
-> **Description:** LegalEase AI is a document simplification tool built using Gemini API, Streamlit, and Hugging Face models. It allows users to upload legal PDFs and automatically receive simplified summaries, clause-level insights, and structured information designed for clarity and accessibility.
-
-- **GitHub:** [hannahjan06/LegalEase-AI](https://github.com/hannahjan06/LegalEase-AI)
-- **Stars:** 12 ⭐
+- **GitHub:** [github.com/Legal-NLP-EkStep/legal_NER](https://github.com/Legal-NLP-EkStep/legal_NER)
+- **Stars:** 85 ⭐
 - **Language:** Python
-- **License:** Other
-
-#### [Lexplore](https://github.com/ryanmcdonough/lexplore)
-> **Description:** Tool to allow extraction of data from legal documents. Provides structured data extraction from unstructured legal text for downstream processing and analysis.
-
-- **GitHub:** [ryanmcdonough/lexplore](https://github.com/ryanmcdonough/lexplore)
-- **Stars:** 13 ⭐
-- **Language:** Python
-- **License:** MIT
+- **License:** Apache-2.0
+- **Last Commit:** not surfaced in search snippet
+- **Category:** legal-ner, judgments, extraction
+- **Best for:** entity extraction from legal judgments
 
 ---
 
-### Legal NLP & Text Analysis
+#### [rhetorical-role-baseline](https://github.com/Legal-NLP-EkStep/rhetorical-role-baseline)
+> **Description:** This OpenNyAI repository provides a benchmark and baseline model for rhetorical role prediction in Indian court judgments. The README explains how judgment sections such as facts, issues, petitioner arguments, respondent arguments, and lower-court rulings can be tagged sentence by sentence to impose structure on otherwise long, messy opinions. For lawyers, that matters because it improves downstream summarization, issue spotting, and explainable retrieval over case law. **GitHub stats:** 43 stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** exact commit date was not exposed in the search snippet.
 
-#### [Legal NER](https://github.com/openlegaldata/legal-ner)
-> **Description:** Named entity recognition for the legal domain. This Python library provides pre-trained models for extracting legal entities such as case names, statutes, judges, parties, and legal concepts from text. Built on spaCy and available for integration into larger legal text processing pipelines.
-
-- **GitHub:** [openlegaldata/legal-ner](https://github.com/openlegaldata/legal-ner)
+- **GitHub:** [github.com/Legal-NLP-EkStep/rhetorical-role-baseline](https://github.com/Legal-NLP-EkStep/rhetorical-role-baseline)
 - **Stars:** 43 ⭐
 - **Language:** Python
-- **License:** MIT
-
-#### [Awesome Legal NLP](https://github.com/maastrichtlawtech/awesome-legal-nlp)
-> **Description:** 📖 A curated list of LegalNLP resources from all around the web. This comprehensive resource list covers datasets, research papers, pre-trained models, and tools for natural language processing in the legal domain. Essential reference for anyone building legal AI applications.
-
-- **GitHub:** [maastrichtlawtech/awesome-legal-nlp](https://github.com/maastrichtlawtech/awesome-legal-nlp)
-- **Stars:** 312 ⭐
-- **Language:** Other
-- **License:** MIT
-
-#### [Legal Sentence Role Classification](https://github.com/bockph/Legal-Sentence-Role-Classification)
-> **Description:** This repo is about the classification of rhetorical roles in Legal Documents such as: Citation, Findings of Fact, Evidence, Legal Rule, Reasoning and other sentences. The used data is based on BVA decisions and a prototype is provided.
-
-- **GitHub:** [bockph/Legal-Sentence-Role-Classification](https://github.com/bockph/Legal-Sentence-Role-Classification)
-- **Stars:** 17 ⭐
-- **Language:** Python
-- **License:** Other
-
-#### [Legalis](https://github.com/cool-japan/legalis)
-> **Description:** Legalis-RS is a Rust framework for parsing, analyzing, and simulating legal statutes. It transforms natural language legal documents into structured, machine-verifiable code while preserving the essential distinction between Deterministic Logic (Code) and Judicial Discretion (Narrative).
-
-- **GitHub:** [cool-japan/legalis](https://github.com/cool-japan/legalis)
-- **Stars:** 12 ⭐
-- **Language:** Rust
-- **License:** Other
-
-#### [Awesome Legal Data](https://github.com/openlegaldata/awesome-legal-data)
-> **Description:** A collection of datasets and other resources for legal text processing. This curated list provides access to legal corpora, court databases, legislation archives, and other essential data sources for training and evaluating legal AI systems.
-
-- **GitHub:** [openlegaldata/awesome-legal-data](https://github.com/openlegaldata/awesome-legal-data)
-- **Stars:** 203 ⭐
-- **Language:** Other
-- **License:** Other
-
-#### [Attribute Charge](https://github.com/thunlp/attribute_charge)
-> **Description:** The source code of our COLING'18 paper "Few-Shot Charge Prediction with Discriminative Legal Attributes". This research implements legal attribute-based charge prediction for criminal cases, useful for automating case analysis and legal reasoning tasks.
-
-- **GitHub:** [thunlp/attribute_charge](https://github.com/thunlp/attribute_charge)
-- **Stars:** 131 ⭐
-- **Language:** Python
-- **License:** Other
-
-#### [TopJudge](https://github.com/thunlp/TopJudge)
-> **Description:** TopJudge is a legal reasoning system for predicting judicial decisions. This system uses machine learning to analyze case facts and predict case outcomes based on historical court decisions.
-
-- **GitHub:** [thunlp/TopJudge](https://github.com/thunlp/TopJudge)
-- **Stars:** 99 ⭐
-- **Language:** Python
-- **License:** MIT
+- **License:** Apache-2.0
+- **Last Commit:** not surfaced in search snippet
+- **Category:** legal-structure, judgments, classification
+- **Best for:** structuring long-form case law
 
 ---
 
-### Legal Chatbots & Assistants
+#### [judgment_extractive_summarizer](https://github.com/Legal-NLP-EkStep/judgment_extractive_summarizer)
+> **Description:** This repository targets AI-assisted summarization of Indian court judgments and explicitly frames the problem around headnotes and editorial summarization workflows. The README describes how long judgments can be reduced into extractive summaries to accelerate human legal review while preserving expert oversight. That makes it particularly relevant for publishing, legal research, and case-digest pipelines rather than general-purpose chat. **GitHub stats:** 10 stars, Python, MIT. **Last GitHub activity surfaced during research:** exact commit date was not exposed in the search snippet.
 
-#### [Lawyer LLaMA](https://github.com/AndrewZhe/lawyer-llama)
-> **Description:** 中文法律LLaMA (LLaMA for Chinese legal domain). A large language model fine-tuned for Chinese legal tasks including legal consultation, case analysis, and legal text generation. Represents the state-of-the-art in Chinese legal AI.
+- **GitHub:** [github.com/Legal-NLP-EkStep/judgment_extractive_summarizer](https://github.com/Legal-NLP-EkStep/judgment_extractive_summarizer)
+- **Stars:** 10 ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** not surfaced in search snippet
+- **Category:** summarization, judgments, headnotes
+- **Best for:** extractive case summarization workflows
 
-- **GitHub:** [AndrewZhe/lawyer-llama](https://github.com/AndrewZhe/lawyer-llama)
-- **Stars:** 986 ⭐
+---
+
+#### [LexNLP](https://github.com/LexPredict/lexpredict-lexnlp)
+> **Description:** LexNLP is one of the older and still relevant legal NLP libraries for extracting information from real, unstructured legal text. The README covers sentence parsing aware of legal abbreviations, models for legal concepts, classifiers for document and clause types, and extractors for monetary amounts, dates, courts, regulations, and citations. It is not a turnkey law-firm app, but it is a strong toolkit for building clause extraction, contract analytics, and legal text parsing systems. **GitHub stats:** 753 stars, Jupyter Notebook, AGPL-3.0. **Last GitHub activity surfaced during research:** 2024-05-27.
+
+- **GitHub:** [github.com/LexPredict/lexpredict-lexnlp](https://github.com/LexPredict/lexpredict-lexnlp)
+- **Stars:** 753 ⭐
+- **Language:** Jupyter Notebook
+- **License:** AGPL-3.0
+- **Last Commit:** 2024-05-27
+- **Category:** legal-nlp, extraction, contracts
+- **Best for:** clause and fact extraction from legal text
+
+---
+
+#### [PAKTON](https://github.com/petrosrapto/PAKTON)
+> **Description:** PAKTON is an academic but practical open source framework for question answering over long legal agreements. The README focuses on automated contract review using a multi-agent architecture plus RAG components, with emphasis on privacy, explainability, and modularity. It is better suited to teams experimenting with contract QA and agentic review pipelines than those seeking a polished production suite. **GitHub stats:** 34 stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** exact commit date was not exposed in the search snippet.
+
+- **GitHub:** [github.com/petrosrapto/PAKTON](https://github.com/petrosrapto/PAKTON)
+- **Stars:** 34 ⭐
 - **Language:** Python
 - **License:** Apache-2.0
+- **Last Commit:** not surfaced in search snippet
+- **Category:** contract-qa, multi-agent, rag
+- **Best for:** long-agreement question answering
 
-#### [Legal ChatGLM](https://github.com/NJU-LegalAI/Legal-ChatGLM)
-> **Description:** 基于中文法律知识的ChatGLM指令微调. A ChatGLM model fine-tuned on Chinese legal knowledge for legal question answering and consultation tasks.
+---
 
-- **GitHub:** [NJU-LegalAI/Legal-ChatGLM](https://github.com/NJU-LegalAI/Legal-ChatGLM)
-- **Stars:** 44 ⭐
-- **Language:** Other
-- **License:** Other
+#### [ContextGem](https://github.com/shcherbak-ai/contextgem)
+> **Description:** ContextGem is not lawyer-only software, but its README is unusually aligned with legal extraction use cases. It is built to reduce boilerplate for structured extraction from documents, with abstractions for document objects, pipelines, serialization, and LLM-based field extraction. The repository is tagged for contract analysis and legaltech, which makes it a practical bridge between generic LLM frameworks and legal document workflows. **GitHub stats:** 1.7k stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** 2025-11-16.
 
-#### [Fuzi Mingcha](https://github.com/irlab-sdu/fuzi.mingcha)
-> **Description:** 夫子•明察司法大模型是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM 为大模型底座，基于海量中文无监督司法语料与有监督司法微调数据训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及司法对话等功能，旨在为用户提供全方位、高精准的法律咨询与解答服务。
-
-- **GitHub:** [irlab-sdu/fuzi.mingcha](https://github.com/irlab-sdu/fuzi.mingcha)
-- **Stars:** 371 ⭐
+- **GitHub:** [github.com/shcherbak-ai/contextgem](https://github.com/shcherbak-ai/contextgem)
+- **Stars:** 1.7k ⭐
 - **Language:** Python
 - **License:** Apache-2.0
-
-#### [CAIL](https://github.com/thunlp/CAIL)
-> **Description:** Chinese AI & Law Challenge. The premier benchmark and competition for legal AI in China, providing datasets and evaluation frameworks for legal case analysis, charge prediction, and legal reasoning tasks.
-
-- **GitHub:** [thunlp/CAIL](https://github.com/thunlp/CAIL)
-- **Stars:** 502 ⭐
-- **Language:** Other
-- **License:** MIT
-
-#### [CAIL2018](https://github.com/thunlp/CAIL2018)
-> **Description:** Dataset and tools from the 2018 Chinese AI & Law Challenge. Contains annotated legal case data for training and evaluating charge prediction and case summary generation models.
-
-- **GitHub:** [thunlp/CAIL2018](https://github.com/thunlp/CAIL2018)
-- **Stars:** 115 ⭐
-- **Language:** Python
-- **License:** MIT
+- **Last Commit:** 2025-11-16
+- **Category:** extraction, contracts, llm
+- **Best for:** structured data extraction from contracts and forms
 
 ---
 
-### Court & Case Management
+### Document Signing and Intake
 
-#### [CaseAce](https://github.com/derekgan08/CaseAce-law-firm-management-system-backend)
-> **Description:** CaseAce - A backend solution for case and staff management in law firms, built with Node.js and Express. Provides API infrastructure for building custom case management systems.
+This category is useful for lawyers, but it is a documented gap for open source AI-native projects. Most strong GitHub repos here are open source e-signature and intake tools rather than deeply AI-driven legal systems.
 
-- **GitHub:** [derekgan08/CaseAce-law-firm-management-system-backend](https://github.com/derekgan08/CaseAce-law-firm-management-system-backend)
-- **Stars:** 19 ⭐
-- **Language:** JavaScript
-- **License:** Other
+#### [DocuSeal](https://github.com/docusealco/docuseal)
+> **Description:** DocuSeal is an open source document filling and signing platform positioned as a DocuSign alternative. The README emphasizes PDF field building, multiple submitters, email automation, signature verification, API access, and mobile-friendly signing flows. It is not an AI system by itself, but it is highly relevant to law firms that want self-hosted intake, execution, and signature workflows connected to AI extraction or matter systems. **GitHub stats:** 11.1k stars, Ruby, AGPL-3.0. **Last GitHub activity surfaced during research:** 2025-12-01.
 
-#### [Namesake](https://github.com/namesakefyi/namesake)
-> **Description:** Web app to aid with the legal name and gender marker change process in the U.S. Specialized tool for handling a specific legal process with guided workflows and document generation.
-
-- **GitHub:** [namesakefyi/namesake](https://github.com/namesakefyi/namesake)
-- **Stars:** 51 ⭐
-- **Language:** TypeScript
-- **License:** MIT
-
-#### [Perma](https://github.com/harvard-lil/perma)
-> **Description:** Indelible links. Harvard's archive solution for creating permanent records of web sources. Essential for lawyers who need to cite and preserve online sources that may disappear over time.
-
-- **GitHub:** [harvard-lil/perma](https://github.com/harvard-lil/perma)
-- **Stars:** 503 ⭐
-- **Language:** JavaScript
-- **License:** Other
-
-#### [Legal AI Agent](https://github.com/Paparusi/legal-ai-agent)
-> **Description:** A Python-based AI agent framework for legal tasks. Provides extensible architecture for building autonomous legal research and document processing agents.
-
-- **GitHub:** [Paparusi/legal-ai-agent](https://github.com/Paparusi/legal-ai-agent)
-- **Stars:** 162 ⭐
-- **Language:** Python
-- **License:** MIT
+- **GitHub:** [github.com/docusealco/docuseal](https://github.com/docusealco/docuseal)
+- **Stars:** 11.1k ⭐
+- **Language:** Ruby
+- **License:** AGPL-3.0
+- **Last Commit:** 2025-12-01
+- **Category:** e-signature, intake, self-hosted
+- **Best for:** self-hosted legal signing workflows
 
 ---
 
-### Multi-language Legal AI
+#### [Documenso](https://github.com/documenso/documenso)
+> **Description:** Documenso is another open source DocuSign alternative that stresses self-hosting, open trust infrastructure, and transparent signing workflows. The README covers React-based signing, Prisma-backed persistence, certificate handling, and Docker deployment, which makes it useful for legal teams that want to keep signature operations in-house. While it is not specifically built for lawyers, it fits legal execution workflows well and has a larger community than most niche legaltech repos. **GitHub stats:** 12.2k stars, TypeScript, AGPL-3.0. **Last GitHub activity surfaced during research:** 2025-12-06.
 
-#### [Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp)
-> **Description:** 64 tools for Korean law — statutes, precedents, ordinances, interpretations | MCP Server · CLI · npm. The most comprehensive open-source toolkit for Korean legal research, covering all major areas of Korean law with both English and Korean interfaces.
-
-- **GitHub:** [chrisryugj/korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp)
-- **Stars:** 300 ⭐
-- **Language:** TypeScript
-- **License:** MIT
-
-#### [Pasal](https://github.com/ilhamfp/pasal)
-> **Description:** Pasal.id - The first open, AI-native Indonesian legal platform. MCP server + REST API + web app giving AI grounded access Indonesian laws. Provides structured access to Indonesian legislation and legal databases.
-
-- **GitHub:** [ilhamfp/pasal](https://github.com/ilhamfp/pasal)
-- **Stars:** 197 ⭐
+- **GitHub:** [github.com/documenso/documenso](https://github.com/documenso/documenso)
+- **Stars:** 12.2k ⭐
 - **Language:** TypeScript
 - **License:** AGPL-3.0
+- **Last Commit:** 2025-12-06
+- **Category:** e-signature, documents, self-hosted
+- **Best for:** open source signing infrastructure
 
-#### [ViLQA](https://github.com/ntphuc149/ViLQA)
-> **Description:** Vietnamese Legal Question Answering with Machine Reading Comprehension (MRC) and Answer Generation (AG) approaches. (KSE 2024). A research implementation for Vietnamese legal QA systems.
+---
 
-- **GitHub:** [ntphuc149/ViLQA](https://github.com/ntphuc149/ViLQA)
-- **Stars:** 15 ⭐
+#### [OpenSign](https://github.com/OpenSignLabs/OpenSign)
+> **Description:** OpenSign describes itself as a premier open source document signing solution and a free DocuSign alternative. The README focuses on secure PDF signing, annotations, templates, multi-signer workflows, OTP verification, audit trails, completion certificates, APIs, and integrations. For legal operations, those auditability and workflow controls matter more than raw AI capability, and OpenSign can sit upstream of OCR, extraction, or matter automation layers. **GitHub stats:** 5.8k stars, JavaScript, AGPL-3.0 per README. **Last GitHub activity surfaced during research:** 2025-11-17.
+
+- **GitHub:** [github.com/OpenSignLabs/OpenSign](https://github.com/OpenSignLabs/OpenSign)
+- **Stars:** 5.8k ⭐
+- **Language:** JavaScript
+- **License:** AGPL-3.0
+- **Last Commit:** 2025-11-17
+- **Category:** e-signature, audit-trail, workflow
+- **Best for:** open source signature workflows with audit logs
+
+---
+
+### OCR and Document Intelligence
+
+#### [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)
+> **Description:** OCRmyPDF adds an OCR text layer to scanned PDFs while preserving the source file structure and producing searchable output. The README highlights multi-language OCR, deskewing, rotation fixes, PDF/A output, metadata control, and command-line batchability. For lawyers dealing with scanned exhibits, court filings, discovery productions, or closing binders, this is one of the highest-value utility repos in the ecosystem because it turns dead PDFs into searchable inputs for downstream AI. **GitHub stats:** 32.0k stars, Python, MPL-2.0. **Last GitHub activity surfaced during research:** 2025-12-15.
+
+- **GitHub:** [github.com/ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)
+- **Stars:** 32.0k ⭐
+- **Language:** Python
+- **License:** MPL-2.0
+- **Last Commit:** 2025-12-15
+- **Category:** ocr, pdf, preprocessing
+- **Best for:** making scanned legal PDFs searchable
+
+---
+
+#### [Tesseract OCR](https://github.com/tesseract-ocr/tesseract)
+> **Description:** Tesseract remains the foundational open source OCR engine for many legal document workflows. The README explains support for more than 100 languages, multiple output formats including searchable PDF, hOCR, TSV, and ALTO, plus both CLI and library usage. It is lower-level than the newer document-AI stacks in this list, but still essential when lawyers need a transparent OCR baseline or want to control the entire ingestion chain. **GitHub stats:** 71.9k stars, C++, Apache-2.0. **Last GitHub activity surfaced during research:** 2026-01-01.
+
+- **GitHub:** [github.com/tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract)
+- **Stars:** 71.9k ⭐
+- **Language:** C++
+- **License:** Apache-2.0
+- **Last Commit:** 2026-01-01
+- **Category:** ocr, engine, multilingual
+- **Best for:** core OCR pipelines and custom legal ingestion stacks
+
+---
+
+#### [Docling](https://github.com/docling-project/docling)
+> **Description:** Docling is one of the strongest current open source repos for preparing complex documents for GenAI workflows. The README focuses on parsing PDFs, DOCX, PPTX, XLSX, HTML, audio transcripts, and images into structured outputs that can feed retrieval or extraction systems. For legal teams, that means less time fighting format chaos and more time building usable pipelines over briefs, contracts, exhibits, and reports. **GitHub stats:** 52.4k stars, Python, MIT. **Last GitHub activity surfaced during research:** 2026-02-06.
+
+- **GitHub:** [github.com/docling-project/docling](https://github.com/docling-project/docling)
+- **Stars:** 52.4k ⭐
 - **Language:** Python
 - **License:** MIT
+- **Last Commit:** 2026-02-06
+- **Category:** document-parser, pdf, genai
+- **Best for:** high-quality legal document conversion
 
-#### [Lex Intelligentia Skills](https://github.com/fbmoulin/lex-intelligentia-skills)
-> **Description:** O primeiro ecossistema de Agent Skills para o Direito Brasileiro. 17 skills para magistrados, advogados e pesquisadores juridicos. The first ecosystem of agent skills for Brazilian law, covering magistrates, lawyers, and legal researchers.
+---
 
-- **GitHub:** [fbmoulin/lex-intelligentia-skills](https://github.com/fbmoulin/lex-intelligentia-skills)
-- **Stars:** 14 ⭐
-- **Language:** Shell
+#### [Unstructured](https://github.com/Unstructured-IO/unstructured)
+> **Description:** Unstructured is an open source ETL layer for turning complex documents into cleaner, chunked, structured data for LLM systems. Its README stresses partitioning, cleaning, chunking, and connectors across many file types and data sources. That matters for lawyers because the legal problem is usually not “chat” first; it is document ingestion first. Unstructured is well suited to discovery-like corpora, knowledge repositories, and document-heavy assistant backends. **GitHub stats:** 13.6k stars, HTML as primary GitHub language, Apache-2.0. **Last GitHub activity surfaced during research:** 2025-12-30.
+
+- **GitHub:** [github.com/Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured)
+- **Stars:** 13.6k ⭐
+- **Language:** HTML
+- **License:** Apache-2.0
+- **Last Commit:** 2025-12-30
+- **Category:** etl, chunking, ingestion
+- **Best for:** large-scale document preprocessing for legal RAG
+
+---
+
+#### [docTR](https://github.com/mindee/doctr)
+> **Description:** docTR is a document text recognition library for OCR-related tasks powered by deep learning. The README presents it as a high-performing, accessible toolkit for text detection and recognition with clean Python APIs and packaged releases. For legal use cases, it becomes valuable when page layout quality, image OCR quality, or custom document types exceed what simpler OCR wrappers can handle. **GitHub stats:** 5.7k stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** latest visible release on 2025-07-09.
+
+- **GitHub:** [github.com/mindee/doctr](https://github.com/mindee/doctr)
+- **Stars:** 5.7k ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2025-07-09 visible GitHub release activity
+- **Category:** ocr, deep-learning, recognition
+- **Best for:** deep-learning OCR on difficult legal documents
+
+---
+
+#### [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)
+> **Description:** PaddleOCR turns PDFs and images into structured AI-friendly data and now markets itself directly around document-to-JSON and document-to-Markdown workflows. The README highlights multilingual coverage, PDF parsing, document structure extraction, and strong integration with downstream AI applications. For lawyers, that means better handling of multilingual contracts, forms, and evidence packets at scale. **GitHub stats:** 66.5k stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** latest visible release on 2025-11-13.
+
+- **GitHub:** [github.com/PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)
+- **Stars:** 66.5k ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2025-11-13 visible GitHub release activity
+- **Category:** ocr, pdf-parser, multilingual
+- **Best for:** multilingual document OCR and parsing
+
+---
+
+#### [Marker](https://github.com/datalab-to/marker)
+> **Description:** Marker is a fast converter from PDF and other document formats into Markdown, JSON, chunks, and HTML. The README focuses on preserving tables, equations, forms, links, and images while stripping headers and footers that confuse downstream models. That is especially valuable for legal packets where formatting carries meaning and hallucination risk rises when the source is poorly converted. **GitHub stats:** 30.9k stars, Python, GPL-3.0. **Last GitHub activity surfaced during research:** 2026-01-07.
+
+- **GitHub:** [github.com/datalab-to/marker](https://github.com/datalab-to/marker)
+- **Stars:** 30.9k ⭐
+- **Language:** Python
+- **License:** GPL-3.0
+- **Last Commit:** 2026-01-07
+- **Category:** pdf-to-markdown, extraction, conversion
+- **Best for:** converting contracts and filings into LLM-ready markdown
+
+---
+
+#### [Surya](https://github.com/datalab-to/surya)
+> **Description:** Surya is a document OCR toolkit covering OCR, layout analysis, reading order, table recognition, and LaTeX OCR across more than 90 languages. Its README makes clear that it is more than text recognition alone: it is intended to understand page structure. For legal workflows, that is useful when intake includes forms, tabular schedules, multilingual attachments, and heavily formatted PDFs that need higher-fidelity parsing. **GitHub stats:** 19.1k stars, Python, GPL-3.0. **Last GitHub activity surfaced during research:** 2025-10-21.
+
+- **GitHub:** [github.com/datalab-to/surya](https://github.com/datalab-to/surya)
+- **Stars:** 19.1k ⭐
+- **Language:** Python
+- **License:** GPL-3.0
+- **Last Commit:** 2025-10-21
+- **Category:** ocr, layout-analysis, tables
+- **Best for:** complex page-layout understanding
+
+---
+
+#### [Layout Parser](https://github.com/Layout-Parser/layout-parser)
+> **Description:** Layout Parser is a unified toolkit for deep learning based document image analysis. The README emphasizes layout detection models, APIs for manipulating layout objects, OCR integration, drawing and visualization, and loading structured layout data from JSON, CSV, and PDF. It is especially useful for lawyers and legal technologists when page geometry matters, such as pleadings, government forms, court scans, and records with dense visual structure. **GitHub stats:** 5.6k stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** 2024-08-15.
+
+- **GitHub:** [github.com/Layout-Parser/layout-parser](https://github.com/Layout-Parser/layout-parser)
+- **Stars:** 5.6k ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2024-08-15
+- **Category:** layout-analysis, ocr, vision
+- **Best for:** document image analysis before legal extraction
+
+---
+
+#### [spaCy Layout](https://github.com/explosion/spacy-layout)
+> **Description:** `spacy-layout` integrates Docling outputs into spaCy documents so that PDFs and Word files become structured, label-rich `Doc` objects with spans, headings, tables, and layout metadata. The README positions it as a bridge between document conversion and NLP, which is exactly where many legal pipelines fail in practice. It is not a full legal app, but it is a sharp component for legal classification, NER, chunking, and search over structured document sections. **GitHub stats:** 803 stars, Python, MIT. **Last GitHub activity surfaced during research:** exact commit date was not exposed in the search snippet.
+
+- **GitHub:** [github.com/explosion/spacy-layout](https://github.com/explosion/spacy-layout)
+- **Stars:** 803 ⭐
+- **Language:** Python
 - **License:** MIT
+- **Last Commit:** not surfaced in search snippet
+- **Category:** nlp, layout, doc-processing
+- **Best for:** combining document structure with NLP pipelines
+
+---
+
+### RAG, Search, and Knowledge Assistants
+
+#### [Haystack](https://github.com/deepset-ai/haystack)
+> **Description:** Haystack is a mature orchestration framework for retrieval-augmented generation, semantic search, question answering, and agentic workflows over private data. The README highlights modular pipelines, retrievers, file converters, vector database support, and deployment options. For lawyers, Haystack is most useful when building matter-specific knowledge bases, internal research copilots, or evidence search interfaces where the team wants tight control over retrieval and prompting rather than a closed SaaS assistant. **GitHub stats:** 23.7k stars, MDX as primary GitHub language, Apache-2.0. **Last GitHub activity surfaced during research:** 2026-01-09.
+
+- **GitHub:** [github.com/deepset-ai/haystack](https://github.com/deepset-ai/haystack)
+- **Stars:** 23.7k ⭐
+- **Language:** MDX
+- **License:** Apache-2.0
+- **Last Commit:** 2026-01-09
+- **Category:** rag, search, orchestration
+- **Best for:** building firm-internal research assistants
+
+---
+
+#### [Onyx](https://github.com/onyx-dot-app/onyx)
+> **Description:** Onyx is a self-hostable AI chat platform with connectors, agents, web search, RAG, MCP support, and air-gapped deployment options. The README explicitly frames it as a feature-rich chat UI that can run against private knowledge sources, which aligns well with legal confidentiality requirements. For lawyers, its main value is turning firm knowledge, document repositories, and policies into an internal assistant without handing documents to a proprietary cloud vendor. **GitHub stats:** 16.8k stars, Python, view-license on GitHub page. **Last GitHub activity surfaced during research:** 2026-01-10.
+
+- **GitHub:** [github.com/onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx)
+- **Stars:** 16.8k ⭐
+- **Language:** Python
+- **License:** View license on GitHub
+- **Last Commit:** 2026-01-10
+- **Category:** knowledge-chat, rag, self-hosted
+- **Best for:** internal legal knowledge assistants
+
+---
+
+#### [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)
+> **Description:** AnythingLLM combines desktop and Docker deployment with built-in RAG, agents, a no-code agent builder, and MCP compatibility. The README and org profile position it as an all-in-one interface for private knowledge interaction, making it approachable for smaller firms or solo practitioners who want a self-hosted assistant without wiring together many lower-level repos. It is broad rather than legal-specific, but highly applicable to document-heavy legal Q&A. **GitHub stats:** 53.3k stars, JavaScript, MIT. **Last GitHub activity surfaced during research:** 2026-01-14.
+
+- **GitHub:** [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)
+- **Stars:** 53.3k ⭐
+- **Language:** JavaScript
+- **License:** MIT
+- **Last Commit:** 2026-01-14
+- **Category:** rag, assistant, self-hosted
+- **Best for:** all-in-one private legal knowledge chat
+
+---
+
+#### [LlamaIndex](https://github.com/run-llama/llama_index)
+> **Description:** LlamaIndex is a data framework for building agents and RAG systems over your own information. The README emphasizes connectors, indexing, retrieval, agent workflows, and integrations, which makes it a common backbone for legal prototypes that need to answer over contracts, memos, policies, or dockets. It is less turnkey than Onyx or AnythingLLM, but stronger as a programmable foundation for a custom legal copilot. **GitHub stats:** 46.1k stars, Python, MIT. **Last GitHub activity surfaced during research:** exact commit date was not exposed in the search snippet.
+
+- **GitHub:** [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index)
+- **Stars:** 46.1k ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** not surfaced in search snippet
+- **Category:** indexing, rag, agents
+- **Best for:** custom legal research and retrieval systems
+
+---
+
+#### [LangChain](https://github.com/langchain-ai/langchain)
+> **Description:** LangChain is the largest open source framework in this list for building agentic and retrieval-heavy LLM applications. Its README is now broader than just chains: it supports agents, integrations, context-aware workflows, and many model backends. For lawyers, LangChain is best treated as infrastructure, not a legal product. It earns a place here because many legal assistants, contract tools, and firm search systems are built on it, and teams may want the ecosystem even when they avoid proprietary hosted platforms. **GitHub stats:** 122k stars, Python, MIT. **Last GitHub activity surfaced during research:** 2025-12-18.
+
+- **GitHub:** [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain)
+- **Stars:** 122k ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2025-12-18
+- **Category:** llm-framework, agents, rag
+- **Best for:** programmable legal AI workflows
+
+---
+
+### Privacy, Redaction, and Annotation
+
+#### [Presidio](https://github.com/microsoft/presidio)
+> **Description:** Presidio is one of the clearest open source options for detecting, masking, redacting, and anonymizing sensitive data across text, images, and structured data. The README highlights configurable recognizers, multiple languages, image redaction, Docker and Kubernetes deployment, and integration with external models. That makes it directly relevant to lawyers handling client PII, privileged material, intake forms, or production sets that need pre-processing before AI use. **GitHub stats:** 6.5k stars, Python, MIT. **Last GitHub activity surfaced during research:** latest visible release on 2025-09-09.
+
+- **GitHub:** [github.com/microsoft/presidio](https://github.com/microsoft/presidio)
+- **Stars:** 6.5k ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2025-09-09 visible GitHub release activity
+- **Category:** pii, redaction, privacy
+- **Best for:** redacting sensitive client data before AI processing
+
+---
+
+#### [scrubadub](https://github.com/LeapBeyond/scrubadub)
+> **Description:** scrubadub removes personally identifiable information from free text and supports detectors for names, email addresses, postal data, credit cards, dates of birth, phone numbers, tax numbers, and more. The README is refreshingly concrete about what it finds and how it can be extended with extra detector packages. For legal teams, it is a practical building block for lightweight de-identification, test data generation, or pre-processing text before indexing and model evaluation. **GitHub stats:** 420 stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** latest visible release on 2023-09-01.
+
+- **GitHub:** [github.com/LeapBeyond/scrubadub](https://github.com/LeapBeyond/scrubadub)
+- **Stars:** 420 ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2023-09-01 visible GitHub release activity
+- **Category:** pii, anonymization, text
+- **Best for:** lightweight text de-identification
+
+---
+
+#### [doccano](https://github.com/doccano/doccano)
+> **Description:** doccano is an open source annotation platform for text classification, sequence labeling, and seq2seq tasks. While not legal-specific, its collaborative annotation workflows are highly relevant for firms and legal AI teams that need to build clause datasets, issue tags, privilege labels, or review corpora. The README emphasizes speed to labeled data and straightforward project setup, which is exactly what many legal NLP initiatives need before models become useful. **GitHub stats:** 10.5k stars, Python, MIT. **Last GitHub activity surfaced during research:** 2025-06-16.
+
+- **GitHub:** [github.com/doccano/doccano](https://github.com/doccano/doccano)
+- **Stars:** 10.5k ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2025-06-16
+- **Category:** annotation, labeling, datasets
+- **Best for:** building legal review and training datasets
+
+---
+
+#### [scrubadub_spacy](https://github.com/LeapBeyond/scrubadub_spacy)
+> **Description:** `scrubadub_spacy` extends scrubadub with spaCy-based detectors for names, dates, locations, and other entities. The README makes clear that it is an add-on package rather than a standalone suite, but that is often exactly what legal engineering teams need: a narrow component that upgrades redaction quality inside a larger pipeline. This category is a gap area overall, and small repos like this are still useful despite limited community size. **GitHub stats:** 41 stars, Python, Apache-2.0. **Last GitHub activity surfaced during research:** latest visible release on 2021-09-30.
+
+- **GitHub:** [github.com/LeapBeyond/scrubadub_spacy](https://github.com/LeapBeyond/scrubadub_spacy)
+- **Stars:** 41 ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2021-09-30 visible GitHub release activity
+- **Category:** pii, spacy, extension
+- **Best for:** spaCy-enhanced de-identification
+
+---
+
+#### [scrubadub_address](https://github.com/LeapBeyond/scrubadub_address)
+> **Description:** `scrubadub_address` is another focused extension package, this time aimed at removing postal addresses with `pyap` and `libpostal`. The README is short but concrete, and for legal workflows that handle client correspondence, intake documents, or generated examples, address-specific cleanup can matter disproportionately. This is a small repo and also evidence of a real market gap: there are still not many well-maintained open source legal-grade redaction packages on GitHub. **GitHub stats:** 1 star, Python, Apache-2.0. **Last GitHub activity surfaced during research:** latest visible release on 2021-10-04.
+
+- **GitHub:** [github.com/LeapBeyond/scrubadub_address](https://github.com/LeapBeyond/scrubadub_address)
+- **Stars:** 1 ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2021-10-04 visible GitHub release activity
+- **Category:** address-redaction, pii, extension
+- **Best for:** address-specific anonymization
 
 ---
 
 ## FAQ
 
-### What are the best AI tools for lawyers in 2026?
+### What are the best open source AI tools for lawyers in 2026?
+For legal-specific work, the strongest GitHub repos in this list are OpenContracts, Opennyai, LexNLP, LawGlance, and PAKTON. For the surrounding document pipeline, Docling, Marker, OCRmyPDF, Presidio, and Haystack are often more production-critical than a chat UI alone.
 
-The best AI tools for lawyers include [CourtListener](https://github.com/freelawproject/courtlistener) for case law research, [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill) for contract analysis, and [Docassemble](https://github.com/jhpyle/docassemble) for document automation. The ideal choice depends on your practice area and specific needs.
+### Are there fully self-hosted AI tools for lawyers on GitHub?
+Yes. OpenContracts, Onyx, AnythingLLM, DocuSeal, Documenso, OpenSign, Haystack, and many OCR/document parsing repos can be self-hosted. Review each project license carefully before firm-wide deployment.
 
-### Are there free AI tools for lawyers?
+### What open source tools help lawyers analyze contracts?
+OpenContracts, LexNLP, ContextGem, PAKTON, Marker, and Docling are the most relevant repos in this list for contract review, extraction, clause analysis, and long-agreement question answering.
 
-Yes! Many powerful AI tools for legal professionals are completely free and open source, including [Legal NER](https://github.com/openlegaldata/legal-ner), [Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp), and [Awesome Legal NLP](https://github.com/maastrichtlawtech/awesome-legal-nlp). Open-source tools can be self-hosted without subscription fees.
+### What open source AI tools help lawyers search scanned PDFs and exhibits?
+OCRmyPDF, Tesseract, PaddleOCR, Surya, Layout Parser, Marker, and Docling are the core open source GitHub options for making scanned legal documents searchable and AI-ready.
 
-### How can lawyers use AI for contract review?
+### Which GitHub repos are best for redaction and privacy in legal AI workflows?
+Presidio is the strongest general option here. scrubadub and its extensions are smaller but useful. This is still a real open source gap compared with OCR and RAG tooling.
 
-Lawyers can use AI for contract review through tools like [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill) which provides CUAD-based risk detection, or [Legal Redline Tools](https://github.com/evolsb/legal-redline-tools) which generates Word documents with tracked changes. These tools automate the tedious process of identifying risky clauses and generating lawyer-ready deliverables.
+### Are there enough true open source legal AI repos yet?
+Not really. There are enough repos to build a strong stack, but legal-specific open source remains much thinner than adjacent categories like OCR, document conversion, and RAG orchestration. That is why some categories here rely on legal-adjacent infrastructure rather than lawyer-only products.
 
-### What AI tools exist for legal research?
+### What should I avoid when choosing open source AI tools for lawyers?
+Avoid repos without clear licenses, repos that depend on closed hosted services for core functionality, and repos that cannot export structured outputs. Also avoid assuming a generic chat app is sufficient if your real bottleneck is OCR, parsing, or redaction quality.
 
-AI tools for legal research include [CourtListener](https://github.com/freelawproject/courtlistener) for U.S. federal cases, [UK Case Law MCP Server](https://github.com/georgejeffers/uk-case-law-mcp-server) for UK judgments, [Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp) for Korean law, and [Pasal](https://github.com/ilhamfp/pasal) for Indonesian law.
+## GitHub Search Queries Used
 
-### How do I choose the right AI tool for my law practice?
+These are the `gh` search patterns used to broaden research after the initial “lawyer” keyword set returned very little:
 
-Consider your practice area, jurisdiction, and specific workflows. For general contract work, [Docassemble](https://github.com/jhpyle/docassemble) and [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill) are excellent choices. For international practices, explore the multi-language tools like [Lawyer LLaMA](https://github.com/AndrewZhe/lawyer-llama) for Chinese law or [ViLQA](https://github.com/ntphuc149/ViLQA) for Vietnamese law.
-
-### Are these AI tools secure for confidential legal work?
-
-These are open-source tools that you can deploy on your own infrastructure, giving you full control over your data. Always review the license and deployment requirements before use. For highly sensitive matters, consider air-gapped deployments or consult with your IT security team.
+```bash
+gh search repos "legal ai contract review" --match name,description,readme --limit 20
+gh search repos "legal nlp" --match name,description,readme --limit 20
+gh search repos "legaltech document signing" --match name,description,readme --limit 20
+gh search repos "ocr pdf parser rag" --match name,description,readme --limit 20
+gh search repos "self-hosted rag documents" --match name,description,readme --limit 20
+gh search repos "pii redaction anonymization" --match name,description,readme --limit 20
+gh search repos "contract analysis llm github" --match name,description,readme --limit 20
+gh search repos "document intelligence markdown pdf" --match name,description,readme --limit 20
+gh search repos "legal judgment summarization" --match name,description,readme --limit 20
+gh search repos "legal named entity recognition" --match name,description,readme --limit 20
+```
 
 ## Contributing
 
-Contributions are welcome! If you know of an AI tool for lawyers that should be on this list, please submit a pull request or open an issue. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+Contributions are welcome, but every submission must include a public GitHub repository URL and must not be a proprietary SaaS product.
 
-**Contribution criteria:**
-- Must be open source (public GitHub repository)
-- Must be specifically relevant to legal work (not general productivity tools)
-- Must have a working URL and clear description
-- Include stars count, language, and license when possible
+Submission checklist:
+- The tool must have a `github.com` repository URL.
+- The repository must be public.
+- The project must have an identifiable license on GitHub.
+- The tool must be meaningfully useful to lawyers, legal ops, legal research, contracts, redaction, OCR, review, or adjacent legal document workflows.
+- Include stars, language, license, and last visible GitHub activity date.
+- If the repo is only indirectly relevant to lawyers, explain the exact legal use case.
+
+For full contribution details, see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## License
 
-This list is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-The individual tools retain their original licenses as specified by their respective repositories.
+MIT License. See [LICENSE](./LICENSE).
