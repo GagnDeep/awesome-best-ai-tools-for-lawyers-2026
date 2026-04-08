@@ -2,59 +2,55 @@
 
 Thanks for contributing to `awesome-best-ai-tools-for-lawyers-2026`.
 
-## Submission Rules
+## Submission Requirements
 
 - Every submission must include a public `github.com` repository URL.
 - No proprietary SaaS products.
-- No closed-source wrappers around closed APIs unless the GitHub repository itself provides meaningful open source functionality.
-- The repository must have a visible license on GitHub.
-- The tool must be relevant to lawyers, legal ops, contract review, legal research, OCR, redaction, legal NLP, annotation, or self-hosted legal document workflows.
+- No closed-source tools.
+- The repository must be relevant to lawyers, legal ops, legal research, contracts, compliance, OCR, document review, or private legal AI workflows.
+- Include license information from GitHub.
+- Include stars, primary language, and a recent activity signal from GitHub.
+- If a tool is only loosely related to legal work, explain the specific legal use case.
 
-## Required Submission Format
+## What To Include
 
-Please open a pull request with:
+Please include:
 
 1. Repository name
 2. GitHub URL
-3. One-paragraph description
-4. Stars count
-5. Primary language
-6. License
-7. Last visible GitHub activity date
-8. Best legal use case
+3. Short description
+4. Primary legal use case
+5. License
+6. Primary language
+7. Why it belongs in this list
 
-Example:
+## What Will Be Rejected
 
-```md
-#### [Tool Name](https://github.com/owner/repo)
-> **Description:** Short summary from the repository README plus why it matters for lawyers.
-
-- **GitHub:** [github.com/owner/repo](https://github.com/owner/repo)
-- **Stars:** 1234 ⭐
-- **Language:** Python
-- **License:** MIT
-- **Last Commit:** 2026-01-15
-- **Category:** contracts, extraction
-- **Best for:** clause extraction from agreements
-```
+- Repo-less products
+- Closed-source products
+- Trial-only SaaS tools
+- Generic AI tools with no plausible legal workflow fit
+- Abandoned repos with no meaningful value beyond historical interest
 
 ## Quality Standard
 
-- Prefer verified, active repositories over abandoned demos.
-- If a category is thin, note the gap instead of stretching relevance.
-- Keep descriptions factual and derived from the repository README and GitHub metadata.
-- Do not remove an existing tool without explaining why in the pull request.
+This repository favors:
 
-## Local Checks
+- Verifiable GitHub-native open source projects
+- Self-hosted or inspectable tooling
+- Honest gap reporting when a category is underdeveloped
 
-Before submitting:
+If you are proposing a new category with fewer than 5 strong repositories, note that clearly in your PR so the gap can be documented instead of hidden.
 
-```bash
-markdownlint README.md CONTRIBUTING.md
-```
+## Pull Requests
 
-If `markdownlint` is unavailable, at minimum confirm the Markdown renders correctly on GitHub.
+Keep pull requests focused. One of these patterns works best:
+
+- Add 1 to 5 clearly relevant tools
+- Fix metadata on existing tools
+- Improve descriptions with better GitHub README-based summaries
+- Add missing verification details
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the MIT License in this repository.
+By contributing, you agree that your contributions will be licensed under the MIT License used by this repository.
